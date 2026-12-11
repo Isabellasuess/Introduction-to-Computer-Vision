@@ -1,5 +1,19 @@
 # Introduction-to-Computer-Vision
 
+## Repository structure
+
+- **Code:** The code of all assignment is in the folder
+  (`Assignments/` or in `Assignment_cnn_brain_tumor/`).
+- **Final results:** The final result of each assignment is in the root folder
+  as a single PNG, Markdown (`.md`) or PDF file, for example
+  `KNN_results.md`, `LinearClassification_results.md` and `cnn_results.pdf`.
+- **Result plot folders:** If a result file contains several plots, these plots
+  are also stored in a separate folder (`KNN_results_plots/`,
+  `LinearClassification_results_plots/`). These folders contain only the plots
+  that appear in the corresponding final `.md` or `.pdf` file.
+
+
+
 ### Installs:
 pip install numpy opencv-python matplotlib scikit-image scikit-learn pillow
 
